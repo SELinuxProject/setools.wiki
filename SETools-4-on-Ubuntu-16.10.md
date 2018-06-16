@@ -1,6 +1,4 @@
-This doc describes how to install [setools 4](https://github.com/TresysTechnology/setools) on Ubuntu 16.10 (x64) with Python 2.7.
-
-Related issue: [Issue 162](https://github.com/TresysTechnology/setools/issues/162)
+This doc describes how to install [setools 4](https://github.com/SELinuxProject/setools) on Ubuntu 16.10 (x64) with Python 2.7.
 
 # 1. Install Ubuntu and Python packages
 

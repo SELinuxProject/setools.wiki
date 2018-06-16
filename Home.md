@@ -19,14 +19,14 @@ seinfoflow | Perform information flow analyses.
 sesearch   | Search rules (allow, type_transition, etc.)
 
 ## Obtaining SETools
-Official releases of SETools may be downloaded from the [releases](https://github.com/TresysTechnology/setools/releases) page.
+Official releases of SETools may be downloaded from the [releases](https://github.com/SELinuxProject/setools/releases) page.
 
 SETools source code is maintained within a GitHub repository.
 From the command line do:
 ```
-  $ git clone https://github.com/TresysTechnology/setools.git
+  $ git clone https://github.com/SELinuxProject/setools.git
 ```
-You may also [browse the GitHub repository](https://github.com/TresysTechnology/setools).
+You may also [browse the GitHub repository](https://github.com/SELinuxProject/setools).
 
 ## Installation
 Please see the README at the top level of the source code tree for information on building and installing SETools.
@@ -34,7 +34,7 @@ Please see the README at the top level of the source code tree for information o
 ## Contributing
 If you'd like to contribute, please send a GitHub pull request (preferred) or send patches to the [SELinux mail list](http://www.nsa.gov/research/selinux/list.shtml).
 
-[![Build Status](https://travis-ci.org/TresysTechnology/setools.svg?branch=master)](https://travis-ci.org/TresysTechnology/setools)
+[![Build Status](https://travis-ci.org/SELinuxProject/setools.svg?branch=master)](https://travis-ci.org/SELinuxProject/setools)
 
 ## Previous Versions
-For prior versions of SETools, please see https://github.com/TresysTechnology/setools3/wiki.
+For version 3 of SETools and earlier, please see https://github.com/TresysTechnology/setools3/wiki.

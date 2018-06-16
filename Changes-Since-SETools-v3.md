@@ -74,4 +74,4 @@ numerous to list here.  The highlights are:
   * There is a notes field for taking notes on results.
 
 ## Testing Differences
-The SETools source code tree now provides automated tests for verifying correctness of the library functions.  Additionally, during development, the [TravisCI continuous integration service](https://travis-ci.org/TresysTechnology/setools) is used so tests are checked each time code is pushed to the repository. The 4.0.0 release has 95% test coverage.
+The SETools source code tree now provides automated tests for verifying correctness of the library functions.  Additionally, during development, the [TravisCI continuous integration service](https://travis-ci.org/SELinuxProject/setools) is used so tests are checked each time code is pushed to the repository. The 4.0.0 release has 95% test coverage.
