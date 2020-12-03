@@ -77,7 +77,5 @@ By making a contribution to this project, I certify that:
     this project or the open source license(s) involved.
 ```
 
-[![Build Status](https://travis-ci.org/SELinuxProject/setools.svg?branch=master)](https://travis-ci.org/SELinuxProject/setools)
-
 ## Previous Versions
 For version 3 of SETools and earlier, please see https://github.com/TresysTechnology/setools3/wiki.
